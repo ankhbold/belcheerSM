@@ -1,0 +1,30 @@
+<?php
+
+return [
+    // general
+    'dashboard' => 'Хянах самбар',
+    'system_settings' => 'Системийн тохиргоо',
+    'settings' => 'Тохиргоо',
+    'livestork_holder' => 'Малчин өрхийн бүртгэл',
+    'registration_pasture_land' => 'Бэлчээрийн газрын бүртгэл',
+    'legal_entities' => 'Хуулийн этгээд',
+    'profCompany' => 'Мэргэжлийн байгууллага',
+    'number_pastures' => 'Малын тоо толгой',
+    'water_land' => 'Газар, усны нэршилийн бүртгэл',
+    'formula_registration' => 'Томьёоны бүртгэл',
+    'order' => 'Захиалга',
+    'user' => 'Хэрэглэгчийн бүртгэл',
+    'role' => 'Хэрэглэгчийн эрхийн бүртгэл',
+    'permission' => 'Зөвшөөрөл',
+    'layer_type' => 'Давхаргын тохиргоо',
+    'layer_code_classify' => 'Давхаргын ангилалын тохиргоо',
+    'zonePasture' => 'Бэлчээрийн суурь тохиргоо',
+    'api' => 'Api бүртгэл',
+    'attribute' => 'Аттрибутын бүртгэл',
+    'attribute_group' => 'Аттрибутын бүлгийн бүртгэл',
+    'layer_attribute_value' => 'Аттрибутын өгөгдлүүд',
+    'baseLayer' => 'Давхаргын бүртгэл',
+    'menu' => 'Цэсийн бүртгэл',
+    'report' => 'Тайлан',
+    'codelist' => 'Жагсаалтын тохиргоо',
+];
